@@ -1,0 +1,20 @@
+{
+  "_type": "arsiruang_full_db",
+  "_version": 1,
+  "_saved_at": null,
+  "db": {
+    "clients": [],
+    "settings": {
+      "studio_name": "Rabbit Interior Studio",
+      "studio_address": "",
+      "studio_phone": "",
+      "studio_email": "",
+      "studio_ig": "",
+      "bank_name": "",
+      "bank_account": "",
+      "bank_holder": ""
+    }
+  },
+  "catalog_delta": {"edits": {}, "adds": [], "deletes": []},
+  "users": []
+}
